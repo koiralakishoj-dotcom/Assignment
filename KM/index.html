@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Girlfriend Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#ff4d6d,#ff758f,#ffb3c1);
+
+height:100vh;
+
+overflow:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.page{
+
+display:none;
+
+width:100%;
+
+height:100%;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+}
+
+.active{
+
+display:flex;
+
+animation:fade .8s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.card{
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(18px);
+
+border-radius:25px;
+
+padding:40px;
+
+width:90%;
+
+max-width:430px;
+
+text-align:center;
+
+box-shadow:0 10px 40px rgba(0,0,0,.25);
+
+color:white;
+
+}
+
+h1{
+
+font-family:"Great Vibes",cursive;
+
+font-size:55px;
+
+margin-bottom:10px;
+
+}
+
+h2{
+
+margin-bottom:15px;
+
+font-weight:600;
+
+}
+
+p{
+
+margin:10px 0;
+
+}
+
+input{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+outline:none;
+
+border-radius:12px;
+
+margin-top:15px;
+
+font-size:16px;
+
+}
+
+button{
+
+margin-top:20px;
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+background:white;
+
+color:#ff4d6d;
+
+font-weight:bold;
+
+font-size:16px;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+#error1,#error2{
+
+color:yellow;
+
+margin-top:10px;
+
+}
+
+.loader{
+
+width:100%;
+
+height:10px;
+
+background:white;
+
+border-radius:50px;
+
+margin-top:25px;
+
+overflow:hidden;
+
+}
+
+.bar{
+
+height:100%;
+
+width:0;
+
+background:#ff1744;
+
+transition:.2s;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- PASSWORD -->
+
+<div class="page active" id="page1">
+
+<div class="card">
+
+<h1>❤️</h1>
+
+<h2>Someone made something special for you</h2>
+
+<p>Enter Password</p>
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button onclick="checkPassword()">
+
+Unlock ❤️
+
+</button>
+
+<p id="error1"></p>
+
+</div>
+
+</div>
+
+<!-- PIN -->
+
+<div class="page" id="page2">
+
+<div class="card">
+
+<h2>Enter Secret PIN ❤️</h2>
+
+<input
+maxlength="4"
+id="pin"
+placeholder="0000">
+
+<button onclick="checkPin()">
+
+Continue
+
+</button>
+
+<p id="error2"></p>
+
+</div>
+
+</div>
+
+<!-- LOADING -->
+
+<div class="page" id="page3">
+
+<div class="card">
+
+<h2>Decrypting Memories...</h2>
+
+<div class="loader">
+
+<div class="bar" id="bar"></div>
+
+</div>
+
+<p id="percent">
+
+0%
+
+</p>
+
+</div>
+
+</div>
+<!-- ========================= -->
+<!-- ENVELOPE PAGE -->
+<!-- ========================= -->
+
+<div class="page" id="page4">
+
+<div class="card">
+
+<h1>💌</h1>
+
+<h2>Your Letter Awaits</h2>
+
+<p>Tap the envelope ❤️</p>
+
+<div id="envelope" onclick="openEnvelope()">
+
+<div class="cover"></div>
+
+<div class="paper">
+
+<p class="miniText">
+
+For the most beautiful girl ❤️
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- LETTER PAGE -->
+<!-- ========================= -->
+
+<div class="page" id="page5">
+
+<div class="card">
+
+<h1 style="font-family:Great Vibes,cursive;font-size:55px;">
+
+My Love ❤️
+
+</h1>
+
+<p style="margin-top:25px;
+font-size:18px;
+line-height:34px;">
+
+Dear Love,
+
+<br><br>
+
+Happy Girlfriend Day.
+
+Even though we are miles apart,
+
+my heart has never felt far from yours.
+
+Thank you for always staying Meri budii,
+
+always caring,
+
+always loving.
+
+You make ordinary days feel special.
+
+And one day,
+
+distance will only become a memory.
+I LOVE YOU MERI BUDII
+❤️
+
+</p>
+
+<div style="margin-top:40px;display:flex;justify-content:space-between;">
+
+<button onclick="previousPage()">
+
+⬅ Back
+
+</button>
+
+<button onclick="nextPage(6)">
+
+Next ➜
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- GALLERY PAGE 1 -->
+<!-- ========================= -->
+
+<div class="page" id="page6">
+
+<div class="card">
+
+<img
+src="images/photo1.jpg"
+style="width:100%;
+height:330px;
+object-fit:cover;
+border-radius:20px;">
+
+<h2 style="margin-top:20px;">
+
+MY LIFE ❤️
+
+</h2>
+
+<p>
+
+I need you only 
+Everything happen only you 
+Those eyes are only mine.
+
+</p>
+
+<div style="margin-top:30px;display:flex;justify-content:space-between;">
+
+<button onclick="previousPage()">
+
+⬅ Back
+
+</button>
+
+<button onclick="nextPage(7)">
+
+Next ➜
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- GALLERY PAGE 2 -->
+<!-- ========================= -->
+
+<div class="page" id="page7">
+
+<div class="card">
+
+<img
+src="images/photo2.jpg"
+style="width:100%;
+height:330px;
+object-fit:cover;
+border-radius:20px;">
+
+<h2 style="margin-top:20px;">
+
+Another Beautiful Memory ❤️
+
+</h2>
+
+<p>
+
+Timi saga kahile pani tardho huna sakdina meri budii 
+Just us.
+
+</p>
+
+<div style="margin-top:30px;display:flex;justify-content:space-between;">
+
+<button onclick="previousPage()">
+
+⬅ Back
+
+</button>
+
+<button onclick="nextPage(8)">
+
+Next ➜
+
+</button>
+
+</div>
+
+</div>
+
+</div><!-- ========================= -->
+<!-- GALLERY PAGE 3 -->
+<!-- ========================= -->
+
+<div class="page" id="page8">
+
+<div class="card">
+
+<img
+src="images/photo3.jpg"
+style="
+width:100%;
+height:330px;
+object-fit:cover;
+border-radius:20px;">
+
+<h2 style="margin-top:20px;">
+A Day I'll Never Forget ❤️
+</h2>
+
+<p>
+
+Blessed from God Itself.
+
+</p>
+
+<div style="margin-top:30px;display:flex;justify-content:space-between;">
+
+<button onclick="previousPage()">
+⬅ Back
+</button>
+
+<button onclick="nextPage(9)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- GALLERY PAGE 4 -->
+<!-- ========================= -->
+
+<div class="page" id="page9">
+
+<div class="card">
+
+<img
+src="images/photo4.jpg"
+style="
+width:100%;
+height:330px;
+object-fit:cover;
+border-radius:20px;">
+
+<h2 style="margin-top:20px;">
+ONLY YOU ❤️
+</h2>
+
+<p>
+
+Distance only changes the number
+of kilometers between us.
+
+It never changes how much
+I love you.
+
+</p>
+
+<div style="margin-top:30px;display:flex;justify-content:space-between;">
+
+<button onclick="previousPage()">
+⬅ Back
+</button>
+
+<button onclick="nextPage(10)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- GALLERY PAGE 5 -->
+<!-- ========================= -->
+
+<div class="page" id="page10">
+
+<div class="card">
+
+<img
+src="images/photo5.jpg"
+style="
+width:100%;
+height:330px;
+object-fit:cover;
+border-radius:20px;">
+
+<h2 style="margin-top:20px;">
+Forever Us ❤️
+</h2>
+
+<p>
+
+Every picture here reminds me
+how lucky I am to have you.
+
+Thank you for being you.
+
+❤️
+
+</p>
+
+<div style="margin-top:30px;display:flex;justify-content:space-between;">
+
+<button onclick="previousPage()">
+⬅ Back
+</button>
+
+<button onclick="nextPage(11)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- FINAL PAGE -->
+<!-- ========================= -->
+
+<div class="page" id="page11">
+
+<div class="card">
+
+<h1 style="
+font-size:70px;
+font-family:Great Vibes,cursive;
+margin-bottom:20px;">
+
+Happy
+Girlfriend Day ❤️
+
+</h1>
+
+<h2>
+
+I Love You
+
+</h2>
+
+<p style="
+margin-top:20px;
+line-height:34px;
+font-size:20px;">
+
+Thank you for loving me.
+
+Thank you for staying.
+
+Thank you for making my life brighter.
+
+I can't wait until the day
+we celebrate this together,
+without distance between us.
+
+❤️
+
+Forever & Always ily Meri budii 
+
+</p>
+
+<div style="
+font-size:70px;
+margin-top:25px;
+animation:pulse 1s infinite;">
+
+❤️
+
+</div>
+
+</div>
+
+</div>
+<style>
+
+/* ---------------- ENVELOPE ---------------- */
+
+#envelope{
+
+width:220px;
+
+height:150px;
+
+margin:35px auto;
+
+background:#ffb6c1;
+
+border-radius:12px;
+
+position:relative;
+
+cursor:pointer;
+
+overflow:hidden;
+
+transition:.6s;
+
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+.cover{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:#ff6b81;
+
+clip-path:polygon(0 0,100% 0,50% 55%);
+
+transform-origin:top;
+
+transition:.8s;
+
+z-index:2;
+
+}
+
+.paper{
+
+position:absolute;
+
+bottom:-120px;
+
+left:10px;
+
+width:200px;
+
+height:120px;
+
+background:white;
+
+color:#ff4d6d;
+
+border-radius:10px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-weight:bold;
+
+transition:.8s;
+
+z-index:1;
+
+padding:10px;
+
+text-align:center;
+
+}
+
+.open .cover{
+
+transform:rotateX(180deg);
+
+}
+
+.open .paper{
+
+bottom:15px;
+
+}
+
+.photo{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+}
+
+</style>
+
+<script>
+
+let currentPage=1;
+
+const password="monika";
+
+const pin="0910";
+
+function showPage(num){
+
+document.querySelectorAll(".page").forEach(page=>{
+
+page.classList.remove("active");
+
+});
+
+document.getElementById("page"+num).classList.add("active");
+
+currentPage=num;
+
+}
+
+function checkPassword(){
+
+const pass=document.getElementById("password").value;
+
+if(pass===password){
+
+showPage(2);
+
+}else{
+
+document.getElementById("error1").innerHTML="Wrong Password ❤️";
+
+}
+
+}
+
+function checkPin(){
+
+const p=document.getElementById("pin").value;
+
+if(p===pin){
+
+showPage(3);
+
+startLoading();
+
+}else{
+
+document.getElementById("error2").innerHTML="Wrong PIN ❤️";
+
+}
+
+}
+
+function startLoading(){
+
+let percent=0;
+
+let bar=document.getElementById("bar");
+
+let txt=document.getElementById("percent");
+
+let loading=setInterval(function(){
+
+percent++;
+
+bar.style.width=percent+"%";
+
+txt.innerHTML=percent+"%";
+
+if(percent>=100){
+
+clearInterval(loading);
+
+setTimeout(function(){
+
+showPage(4);
+
+},500);
+
+}
+
+},35);
+
+}
+function openEnvelope(){
+
+const env=document.getElementById("envelope");
+
+env.classList.add("open");
+
+setTimeout(function(){
+
+showPage(5);
+
+},1800);
+
+}
+
+function nextPage(num){
+
+showPage(num);
+
+}
+
+function previousPage(){
+
+if(currentPage>1){
+
+showPage(currentPage-1);
+
+}
+
+}
+
+/* Floating Hearts */
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.style.position="fixed";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.bottom="-40px";
+
+heart.style.fontSize=(20+Math.random()*20)+"px";
+
+heart.style.pointerEvents="none";
+
+heart.style.animation="floatHeart 6s linear forwards";
+
+document.body.appendChild(heart);
+
+setTimeout(function(){
+
+heart.remove();
+
+},6000);
+
+}
+
+setInterval(createHeart,700);
+
+/* Heart Animation */
+
+const style=document.createElement("style");
+
+style.innerHTML=`
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+`;
+
+document.head.appendChild(style);
+/* ---------- Optional Background Music ---------- */
+
+// Uncomment these lines if you add music/music.mp3
+
+/*
+const music=new Audio("music/music.mp3");
+
+music.loop=true;
+
+music.volume=0.4;
+
+document.body.addEventListener("click",function(){
+
+music.play();
+
+},{once:true});
+*/
+
+/* ---------- Small Ending Animation ---------- */
+
+const replayBtn=document.querySelector("#page11 button");
+
+if(replayBtn){
+
+replayBtn.addEventListener("mouseenter",function(){
+
+this.style.transform="scale(1.08)";
+
+});
+
+replayBtn.addEventListener("mouseleave",function(){
+
+this.style.transform="scale(1)";
+
+});
+
+}
+
+/* ---------- Clear Errors When Typing ---------- */
+
+document.getElementById("password").addEventListener("input",function(){
+
+document.getElementById("error1").innerHTML="";
+
+});
+
+document.getElementById("pin").addEventListener("input",function(){
+
+document.getElementById("error2").innerHTML="";
+
+});
+
+/* ---------- Press Enter Support ---------- */
+
+document.getElementById("password").addEventListener("keypress",function(e){
+
+if(e.key==="Enter") checkPassword();
+
+});
+
+document.getElementById("pin").addEventListener("keypress",function(e){
+
+if(e.key==="Enter") checkPin();
+
+});
+
+</script>
+
+</body>
+
+</html>

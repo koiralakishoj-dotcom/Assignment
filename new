@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Love ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts"></div>
+
+<!-- PASSWORD PAGE -->
+
+<section class="page active" id="passwordPage">
+
+<div class="card">
+
+<h1>❤️</h1>
+
+<h2>Someone made something special for you...</h2>
+
+<p>Enter Password</p>
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button onclick="checkPassword()">
+Unlock ❤️
+</button>
+
+<p id="passError"></p>
+
+</div>
+
+</section>
+
+<!-- PIN PAGE -->
+
+<section class="page" id="pinPage">
+
+<div class="card">
+
+<h2>Enter Secret PIN ❤️</h2>
+
+<input
+type="password"
+maxlength="4"
+id="pin"
+placeholder="0000">
+
+<button onclick="checkPin()">
+Continue
+</button>
+
+<p id="pinError"></p>
+
+</div>
+
+</section>
+
+<!-- LOADING -->
+
+<section class="page" id="loadingPage">
+
+<div class="card">
+
+<h2>Decrypting Memories...</h2>
+
+<div class="loader">
+
+<div class="bar"></div>
+
+</div>
+
+<p id="loadingText">
+0%
+</p>
+
+</div>
+
+</section>
+
+<!-- ENVELOPE -->
+
+<section class="page" id="envelopePage">
+
+<div class="card">
+
+<h2>💌</h2>
+
+<div id="envelope">
+
+<div class="flap"></div>
+
+<div class="letter"></div>
+
+</div>
+
+<button onclick="openEnvelope()">
+Open Letter ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- LETTER -->
+
+<section class="page" id="letterPage">
+
+<div class="card">
+
+<h1 class="loveTitle">
+To My Favorite Person ❤️
+</h1>
+
+<p class="letterText">
+
+Write your beautiful message here.
+
+You can make it as long as you want.
+
+Tomorrow is Girlfriend Day and I wanted to create
+something that would always stay with you.
+
+No matter how many miles separate us,
+my heart has always found its way to you.
+
+❤️
+
+</p>
+
+<div class="navButtons">
+
+<button onclick="previousPage()">
+⬅ Back
+</button>
+
+<button onclick="nextPage('gallery1')">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY 1 -->
+
+<section class="page" id="gallery1">
+
+<div class="card gallery">
+
+<img
+src="images/photo1.jpg"
+class="photo">
+
+<h2>Our Memory ❤️</h2>
+
+<p>
+
+Write anything here...
+
+</p>
+
+<div class="navButtons">
+
+<button onclick="previousPage()">
+⬅ Back
+</button>
+
+<button onclick="nextPage('gallery2')">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY 2 -->
+
+<section class="page" id="gallery2">
+
+<div class="card gallery">
+
+<img
+src="images/photo2.jpg"
+class="photo">
+
+<h2>Another Memory ❤️</h2>
+
+<p>
+
+Write another message...
+
+</p>
+
+<div class="navButtons">
+
+<button onclick="previousPage()">
+⬅ Back
+</button>
+
+<button onclick="nextPage('gallery3')">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY 3 -->
+
+<section class="page" id="gallery3">
+
+<div class="card gallery">
+
+<img
+src="images/photo3.jpg"
+class="photo">
+
+<h2>❤️</h2>
+
+<p>
+
+Write another memory...
+
+</p>
+
+<div class="navButtons">
+
+<button onclick="previousPage()">
+⬅ Back
+</button>
+
+<button onclick="nextPage('finalPage')">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="page" id="finalPage">
+
+<div class="card final">
+
+<h1>
+
+Happy Girlfriend Day ❤️
+
+</h1>
+
+<h2>
+
+I Love You Forever
+
+</h2>
+
+<p>
+
+Distance means so little,
+
+when someone means so much.
+
+❤️
+
+</p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
